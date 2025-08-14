@@ -1,0 +1,13 @@
+.question-wrp{
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.question-wrp .img-question{
+    width: 100px;
+    height: 100px;
+}

@@ -1,0 +1,23 @@
+.img-side-bar{
+    margin:20px auto ;
+}
+
+.sidebar-nav .active{
+background-color: #4cd964 !important;
+color: white;
+padding: 8px;
+border-radius: 6px;
+text-align: center;
+}
+
+.sidebar-nav a{
+    background-color: #1e2939;
+    color: white;
+    padding: 6px;
+    border-radius: 8px;
+    text-align: center;
+    }
+
+    .sidebar-nav a:hover{
+        background-color: #28374d;
+        }
